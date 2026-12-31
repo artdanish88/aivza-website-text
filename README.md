@@ -2,7 +2,7 @@
 
 One text that asks an AI for a small website in **one file**, with a form that is made to really send, and one check before you share it.
 
-Video: https://youtu.be/VIDEO_ID
+Video: https://youtu.be/ClLwEhuBTb4
 
 ```text
 Make me a website from my notes below: one HTML file called index.html.
